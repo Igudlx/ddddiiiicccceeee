@@ -1,0 +1,10 @@
+{
+  "name": "userscript-host",
+  "private": true,
+  "scripts": {
+    "build": "javascript-obfuscator src/core.js --output public/payload/core.js --compact true --control-flow-flattening true --control-flow-flattening-threshold 1 --dead-code-injection true --dead-code-injection-threshold 0.4 --string-array true --string-array-encoding base64 --string-array-threshold 1 --self-defending true --rename-globals false"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^4.1.1"
+  }
+}
